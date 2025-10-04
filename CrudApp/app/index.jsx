@@ -39,7 +39,7 @@ export default function Index() {
     }
 
     fetchData()
-  }, [data])
+  }, [])
 
   useEffect(() => {
     const storeData = async () => {
